@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+71898270f2fcedbe629e4d46315216f948c762aa03ec7fcd2e8f2fc7acf98cca  sc_anonymization_win_lin_v1.0.0.zip
+00bb354506757c563654299621a4af6324d19589b0e388dd0fadd04a96d354f4  install_anonymization.ps1
